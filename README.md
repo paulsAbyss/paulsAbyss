@@ -11,41 +11,65 @@
 
 I'm a Software Systems student at SFU (graduating 2028). I like work where the result can be checked: **a score that has to beat a control, a test that has to pass, a bot reply that has to parse.** Lately that has meant matching Canadian terrain to the Moon and Mars for **NASA Space Apps 2026**, and building an **LLM-powered GitHub Action** with SFU's Open Source Development Club.
 
-## 🚀 Analog Explorer: Earth places that look like the Moon and Mars
+## 🚀 Analog Explorer
 
-**[nasa-sfu](https://github.com/filBraga/nasa-sfu)** · NASA Space Apps 2026, Nov 14–15 · team project
+**[nasa-sfu](https://github.com/filBraga/nasa-sfu)** · NASA Space Apps 2026
 
-The challenge was to find places on Earth that resemble planned Moon base sites and Mars. We pulled real elevation data (Copernicus 30 m for Earth, HRSC-MOLA for Mars, LRO LOLA for the Moon), put every site on the same local grid, and scored terrain similarity one measure at a time: slope, roughness, crater shape and more. The matches appear on three.js globes with side-by-side 3D terrain.
+Finds places in Canada whose terrain matches Moon and Mars sites, using real elevation data, and shows the matches on 3D globes.
 
 > [!NOTE]
-> **How we knew it worked.** Known analogs had to outrank control sites such as prairie and mountains. For Jezero crater on Mars, Haughton crater scores **0.68** and the best control **0.41**. The Moon's Shackleton crater scores low against everything, because it is about **37× deeper for its width** than any Earth candidate. Low gravity and no erosion keep lunar craters sharp, and nothing on Earth reproduces that.
-
-**What I built**
+> For Jezero crater on Mars, a real Earth analog scores **0.68** and the best control site **0.41**.
 
 <table>
   <tr>
-    <td width="50%" valign="top"><b>🔴 Mars targets</b><br><sub>Added the Mars target data and changed the scoring so Mars sites compare properly against Earth candidates.</sub></td>
-    <td width="50%" valign="top"><b>🗄️ Shared data sync</b><br><sub>Wrote a script that pushes and pulls the team's large datasets through Supabase Storage, so nobody re-downloads them.</sub></td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><b>🌍 Globe and matches panel</b><br><sub>Cleaned up the globe visuals and the top-matches panel in the three.js viewer.</sub></td>
-    <td width="50%" valign="top"><b>🧩 Merging the team's work</b><br><sub>Merged teammates' design and feature branches into main during the hackathon.</sub></td>
+    <td width="25%" valign="top"><b>🔴 Mars targets</b><br><sub>Added the Mars data and its scoring.</sub></td>
+    <td width="25%" valign="top"><b>🗄️ Data sync</b><br><sub>Shared datasets through Supabase Storage.</sub></td>
+    <td width="25%" valign="top"><b>🌍 Globe UI</b><br><sub>Polished the three.js globes and matches panel.</sub></td>
+    <td width="25%" valign="top"><b>🧩 Merges</b><br><sub>Brought teammates' branches into main.</sub></td>
   </tr>
 </table>
 
-## 🤖 GitHub CI/CD Bot: AI pull request reviews in GitHub Actions
+## 🤖 GitHub CI/CD Bot
 
-**[github-ci-cd-bot](https://github.com/sfuosdev/github-ci-cd-bot)** · SFU Open Source Development Club · Fall 2026
+**[github-ci-cd-bot](https://github.com/sfuosdev/github-ci-cd-bot)** · SFU Open Source Development Club
 
-A GitHub Action that summarizes pull requests, posts review comments, and explains why a CI run failed, using an LLM. There's no separate frontend: GitHub's own PR and Actions pages are the interface.
-
-**My merged pull requests**
+A GitHub Action that uses an LLM to summarize pull requests, review code and explain failed CI runs.
 
 <table>
   <tr>
-    <td width="33%" valign="top"><b><a href="https://github.com/sfuosdev/github-ci-cd-bot/pull/49">#49</a> · LLM client</b><br><sub>The client the bot uses to call the model, with its config and tests.</sub></td>
-    <td width="33%" valign="top"><b><a href="https://github.com/sfuosdev/github-ci-cd-bot/pull/44">#44</a> · Prompts and a fake LLM</b><br><sub>The prompt files, plus a fake LLM so tests run without real API calls.</sub></td>
-    <td width="33%" valign="top"><b><a href="https://github.com/sfuosdev/github-ci-cd-bot/pull/53">#53</a> · PR summarizer</b><br><sub>Asks the model for <code>{ overview, changes, reviewAreas }</code>, checks the shape, and retries once before giving up.</sub></td>
+    <td width="33%" valign="top"><b>🔌 LLM client</b><br><sub>How the bot calls the model, with tests.</sub></td>
+    <td width="33%" valign="top"><b>🧪 Prompts and fake LLM</b><br><sub>Tests run without real API calls.</sub></td>
+    <td width="33%" valign="top"><b>📝 PR summarizer</b><br><sub>Validated JSON summaries, with one retry.</sub></td>
+  </tr>
+</table>
+
+## 📚 StudBuds
+
+**[276-project](https://github.com/waz604/276-project)** · CMPT 276 team project
+
+A study platform where students learn together through active recall.
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><b>🃏 Study modes</b><br><sub>Flashcards, quizzes and timed challenges.</sub></td>
+    <td width="33%" valign="top"><b>🔥 Gamification</b><br><sub>XP, streaks, badges and progress tracking.</sub></td>
+    <td width="33%" valign="top"><b>💬 Group study</b><br><sub>Study groups with built-in chat.</sub></td>
+  </tr>
+</table>
+
+<sub>Java 21 · Spring Boot · PostgreSQL · Thymeleaf · Docker</sub>
+
+## 🌙 Dream Journal
+
+**[Dream_Journal](https://github.com/Derpycat306/Dream_Journal)** · SystemsHacks 2025 · [Devpost](https://devpost.com/software/dream-journal-tcbdre)
+
+An app for recording dreams and looking back on them, built in a weekend.
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><b>🏆 Category winner</b><br><sub>Won "Lucid Dreamer" at SystemsHacks 2025.</sub></td>
+    <td width="33%" valign="top"><b>✍️ Dream log</b><br><sub>Record dreams and review past entries.</sub></td>
+    <td width="33%" valign="top"><b>⚡ Built fast</b><br><sub>HTML, CSS and JavaScript, with a team.</sub></td>
   </tr>
 </table>
 
@@ -70,15 +94,6 @@ A GitHub Action that summarizes pull requests, posts review comments, and explai
   <img src="https://img.shields.io/badge/Docker-14213D?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Git-14213D?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
-
-<details>
-  <summary><b>📚 Earlier projects</b></summary>
-  <br>
-
-- **[StudBuds](https://github.com/waz604/276-project)**, CMPT 276 team project. A study platform with flashcards, quizzes, XP and streaks, and group chat. Java 21, Spring Boot, PostgreSQL and Thymeleaf, run in Docker.
-- **[Dream Journal](https://github.com/Derpycat306/Dream_Journal)**, SystemsHacks 2025. An app for recording dreams, built in a weekend with HTML, CSS and JavaScript. 🏆 Won the **"Lucid Dreamer"** category ([Devpost](https://devpost.com/software/dream-journal-tcbdre)).
-
-</details>
 
 ---
 
